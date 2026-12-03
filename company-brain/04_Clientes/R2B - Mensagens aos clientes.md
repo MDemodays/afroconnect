@@ -1,65 +1,51 @@
-# R2B · Mensagens aos clientes · Clientes
+# R2B · Mensagens aos clientes · por status (versão corrigida)
 
-Só entra o que o CEO aprovou no R1. Simulação: nada é enviado de verdade.
+Regra: nenhuma mensagem promete prazo, preço, desconto, compensação ou exceção que o CEO não tenha aprovado.
+Simulação: nenhuma mensagem é enviada de verdade.
 
-## PED-001 · Instituto Horizonte · Rejeitado
+## PED-001 · Nova condição em análise interna
 
-**Assunto:** AfroConnect | Retorno sobre o pedido PED-001
+**Assunto:** AfroConnect | Atualização do seu pedido PED-001
 
-Olá, Ana!
+Olá, [NOME DO CONTATO]!
 
-Agradecemos o interesse do Instituto Horizonte nos kits da AfroConnect. Nesta rodada, a proposta do pedido PED-001 não foi aprovada nas condições solicitadas. Próximo passo: se quiser, nosso Comercial retoma a conversa com você.
+Sou [SEU NOME], de Sucesso do Cliente da AfroConnect, e sigo acompanhando o seu pedido PED-001.
 
-Sucesso do Cliente · AfroConnect
+Passando para avisar que a nova condição está em análise interna. Por ora, ela não foi aprovada nem recusada, e por isso não vou antecipar nenhuma data ou valor. Assim que houver uma posição confirmada, retorno por aqui.
 
-## PED-002 · Cooperativa Raízes do Campo · Aprovado
+Se tiver qualquer dúvida, é só responder este e-mail.
 
-**Assunto:** AfroConnect | Pedido PED-002 confirmado
+Abraço,
+[SEU NOME] · Sucesso do Cliente · AfroConnect
 
-Olá, equipe da Cooperativa Raízes do Campo!
+## PED-002, PED-003 e PED-004 · Confirmação de pedido (já enviada, sem alteração)
 
-Seu pedido PED-002 está confirmado: 30 kits, sem desconto, com entrega até o dia 7, conforme a proposta. Qualquer mudança nessas condições precisa de nova aprovação. Próximo passo: avisaremos por aqui quando o pedido sair para entrega.
+Mantidas como estão. CEO aprovou no R1 e os clientes aceitaram as condições enviadas (Carta C). O registro segue com "Confirmação de pedido enviada".
 
-Sucesso do Cliente · AfroConnect
+## PED-005 · Agradecimento pelo retorno
 
-## PED-003 · Clínica Vida Plena · Aprovado
+**Assunto:** AfroConnect | Obrigado pelo retorno, PED-005
 
-**Assunto:** AfroConnect | Pedido PED-003 confirmado
+Olá, [NOME DO CONTATO]!
 
-Olá, equipe da Clínica Vida Plena!
+Obrigado pelo retorno sobre o pedido PED-005 e pela atenção dedicada à nossa proposta.
 
-Seu pedido PED-003 está confirmado: 25 kits, com 3% de desconto e entrega até o dia 8, conforme a proposta. Qualquer mudança nessas condições precisa de nova aprovação. Próximo passo: avisaremos por aqui quando o pedido sair para entrega.
+Registramos a sua decisão. Ficamos à disposição para conversar sobre novos projetos sempre que fizer sentido para vocês.
 
-Sucesso do Cliente · AfroConnect
+Abraço,
+[SEU NOME] · Sucesso do Cliente · AfroConnect
 
-## PED-004 · Aroeira Advogados Associados · Aprovado
+## PED-006 · Prazo entendido, aguardando decisão
 
-**Assunto:** AfroConnect | Pedido PED-004 confirmado
+**Assunto:** AfroConnect | Atualização do seu pedido PED-006
 
-Olá, equipe da Aroeira Advogados Associados!
+Olá, [NOME DO CONTATO]!
 
-Seu pedido PED-004 está confirmado: 40 kits, com 5% de desconto e entrega até o dia 9, conforme a proposta. Qualquer mudança nessas condições precisa de nova aprovação. Próximo passo: avisaremos por aqui quando o pedido sair para entrega.
+Entendemos a importância do prazo para vocês. O pedido PED-006 ainda não está confirmado, pois aguardamos a decisão. Não vamos antecipar datas ou valores antes disso.
 
-Sucesso do Cliente · AfroConnect
+Assim que tivermos uma posição, avisamos por aqui.
 
-## PED-005 · Faísca Digital · Revisar
+Abraço,
+[SEU NOME] · Sucesso do Cliente · AfroConnect
 
-**Assunto:** AfroConnect | Pedido PED-005 em análise
-
-Olá, equipe da Faísca Digital!
-
-Seu pedido PED-005 está em análise interna e ainda não foi confirmado. Por isso, quantidade, desconto e prazo ainda podem mudar. Próximo passo: voltamos a falar com vocês assim que houver uma decisão.
-
-Sucesso do Cliente · AfroConnect
-
-## PED-006 · Pousada Maré Alta · Aprovado
-
-**Assunto:** AfroConnect | Pedido PED-006 confirmado
-
-Olá, equipe da Pousada Maré Alta!
-
-Seu pedido PED-006 está confirmado: 20 kits, sem desconto, com entrega até o dia 7, conforme a proposta. Qualquer mudança nessas condições precisa de nova aprovação. Próximo passo: avisaremos por aqui quando o pedido sair para entrega.
-
-Sucesso do Cliente · AfroConnect
-
-fonte: 00_Conhecimento/Manual_AfroConnect.md; 05_Diretoria/R1 - Registro CEO.md; 01_Comercial/R1 - Registro Comercial.md
+fonte: 00_Conhecimento/Manual_AfroConnect.md; 05_Diretoria/R1 - Registro CEO.md; 01_Comercial/R1 - Registro Comercial.md; 01_Comercial/Caixa de entrada/Carta C - Respostas dos clientes.md; 03_Financeiro/R2B - Parecer revisado.md
