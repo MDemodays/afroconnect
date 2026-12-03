@@ -8,7 +8,7 @@ Só entra o que o CEO aprovou no R1. Simulação: nada é enviado de verdade.
 
 Olá, Ana!
 
-Agradecemos o interesse da Instituto Horizonte nos kits da AfroConnect. Nesta rodada, a proposta do pedido PED-001 não foi aprovada nas condições solicitadas. Próximo passo: se quiser, nosso Comercial retoma a conversa com você.
+Agradecemos o interesse do Instituto Horizonte nos kits da AfroConnect. Nesta rodada, a proposta do pedido PED-001 não foi aprovada nas condições solicitadas. Próximo passo: se quiser, nosso Comercial retoma a conversa com você.
 
 Sucesso do Cliente · AfroConnect
 
