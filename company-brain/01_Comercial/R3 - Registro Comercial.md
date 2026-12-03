@@ -8,5 +8,5 @@ PED-004;Aroeira Advogados Associados (jurídico);40;150;5;9;Aceito
 PED-005;Faísca Digital (tecnologia);60;150;5;10;Recusado
 PED-006;Pousada Maré Alta (turismo);20;150;0;7;Em negociação
 ```
-aprendizado: Com tudo registrado no Company Brain, o fechamento do Comercial sai direto da fonte, e o PED-001 só vira Aceito quando o CEO registrar a nova aprovação.
-fonte: 00_Conhecimento/Manual_AfroConnect.md; 01_Comercial/R2B - Registro Comercial.md; 01_Comercial/Caixa de entrada/Carta C - Respostas dos clientes.md; 03_Financeiro/R2B - Registro Financeiro.md; 04_Clientes/R2B - Registro Clientes.md; 05_Diretoria/R1 - Registro CEO.md
+aprendizado: O CEO aprovou o PED-001 com margem de 38%, mas a fonte mostra 30% (Carta B) e parecer Segurar do Financeiro, então o Comercial não marca Aceito: a aprovação precisa ser refeita sobre os números atuais.
+fonte: 00_Conhecimento/Manual_AfroConnect.md; 01_Comercial/R2B - Registro Comercial.md; 01_Comercial/Caixa de entrada/Carta C - Respostas dos clientes.md; 02_Operacoes/Caixa de entrada/Carta B - E-mail do fornecedor.md; 02_Operacoes/R2B - Auditoria da propagação.md; 03_Financeiro/R2B - Registro Financeiro.md; 05_Diretoria/R2B - Registro CEO.md
