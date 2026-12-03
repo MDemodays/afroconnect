@@ -1,9 +1,7 @@
-Crie no Company Brain, na pasta 01_Comercial, o arquivo "00 - Check-in Mesa 1.md" com o texto:
-
 # Check-in Mesa 1 · Comercial
-IA usada: (nome da IA)
-Código do Manual: (o código de verificação)
-Papéis: (nomes ou apelidos de Líder, Piloto, Guardião, Porta-voz e Auditor)
-aprendizado: (uma frase sobre o que muda quando a IA lê a fonte da empresa)
+IA usada: Claude
+Código do Manual: BAOBA-26
+Papéis: Líder: (pendente) · Piloto: (pendente) · Guardião: (pendente) · Porta-voz: (pendente) · Auditor: (pendente)
+aprendizado: Quando a IA lê a fonte da empresa, ela responde com as regras e os números oficiais e mostra a conta, em vez de chutar.
 
-Se você não puder escrever na pasta, me entregue o texto pronto para eu salvar.
+fonte: 00_Conhecimento/Manual_AfroConnect.md
