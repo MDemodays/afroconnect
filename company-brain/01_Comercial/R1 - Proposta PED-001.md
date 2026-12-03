@@ -1,11 +1,26 @@
-R1 está pronta, com a proposta e e-mail do PED-001 e o Registro Comercial em arquivos para salvar em 01_Comercial. Usei a Carta A que achei no Company Brain.
+# R1 · Proposta PED-001 · Instituto Horizonte (fictício)
 
-FATO (Manual, seção 3)
+## Proposta
+| Item | Valor |
+|---|---|
+| Cliente | Instituto Horizonte (educação), Ana Lima, Compras |
+| Produto e quantidade | KIT-01, kit corporativo personalizado · 200 kits |
+| Preço | R$150 por kit (preço de lista) |
+| Desconto e total | 10% (aguardando aprovação do CEO) · total R$27.000 (200 × 150 × 0,90) |
+| Prazo | entrega até o dia 10 (previsão interna: dia 9) |
+| Pagamento | 50% na confirmação (R$13.500) e 50% na entrega (R$13.500) |
+| Validade | 5 dias |
 
-O desconto de 10% não está na alçada do Comercial, que vai até 5%. Quem aprova é o CEO, e o aceite ainda precisa de Operações e Financeiro.
-Margem de 31,1% e entrega no dia 9, dentro do prazo.
-O e-mail não promete os 10% e diz que o desconto está em aprovação.
+## E-mail de envio
+Assunto: Proposta AfroConnect PED-001 · 200 kits para o encontro anual
 
-SUGESTÃO: PED-002 a PED-006 com clientes fictícios de 20 a 60 kits, descontos de 0% a 5% e margens de 33% a 43%, todos com status Proposta.
+Olá, Ana!
+Obrigado pelo pedido. Segue a proposta para 200 kits KIT-01 a R$150 por kit, com entrega até o dia 10 e pagamento de 50% na confirmação e 50% na entrega.
+O desconto de 10% está em aprovação interna e confirmamos o total de R$27.000 assim que ele for aprovado.
+Esta proposta vale por 5 dias.
 
-Atenção: o arquivo de Check-in no Company Brain está com o texto do pedido, não com o check-in preenchido.
+Próximo passo: confirmamos o desconto e você nos dá o aceite para iniciarmos a produção.
+
+Comercial · AfroConnect (empresa fictícia)
+
+fonte: 00_Conhecimento/Manual_AfroConnect.md; 01_Comercial/Caixa de entrada/Carta A - E-mail do Instituto Horizonte.md
