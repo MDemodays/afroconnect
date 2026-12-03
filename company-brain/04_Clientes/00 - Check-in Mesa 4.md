@@ -1,9 +1,14 @@
-Crie no Company Brain, na pasta 04_Clientes, o arquivo "00 - Check-in Mesa 4.md" com o texto:
-
 # Check-in Mesa 4 · Clientes
-IA usada: (nome da IA)
-Código do Manual: (o código de verificação)
-Papéis: (nomes ou apelidos de Líder, Piloto, Guardião, Porta-voz e Auditor)
-aprendizado: (uma frase sobre o que muda quando a IA lê a fonte da empresa)
 
-Se você não puder escrever na pasta, me entregue o texto pronto para eu salvar.
+IA usada: Microsoft Copilot
+
+Código do Manual: BAOBA-26
+
+Papéis:
+- Líder: Maria
+- Piloto: a definir (Ana, Claudia ou Jose)
+- Guardião: a definir (Ana, Claudia ou Jose)
+- Porta-voz: a definir (Ana, Claudia ou Jose)
+- Auditor: a definir (Ana, Claudia ou Jose)
+
+aprendizado: Quando a IA lê a fonte da empresa, ela para de inventar e passa a responder com base nas regras documentadas. Próximo passo: autonomia controlada, automatizando primeiro tarefas de baixo risco, como classificação e organização de atendimentos.
