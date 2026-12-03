@@ -1,9 +1,16 @@
-Crie no Company Brain, na pasta 02_Operacoes, o arquivo "00 - Check-in Mesa 2.md" com o texto:
-
 # Check-in Mesa 2 · Operações
-IA usada: (nome da IA)
-Código do Manual: (o código de verificação)
-Papéis: (nomes ou apelidos de Líder, Piloto, Guardião, Porta-voz e Auditor)
-aprendizado: (uma frase sobre o que muda quando a IA lê a fonte da empresa)
 
-Se você não puder escrever na pasta, me entregue o texto pronto para eu salvar.
+IA usada: ChatGPT (GPT-6)
+
+Código do Manual: BAOBA-26
+
+Papéis:
+- Líder: Chico Bento
+- Piloto: Rodrigo Bento
+- Guardião: Bento XVI
+- Porta-voz: Bento Gonçalves
+- Auditor: Bento Carneiro
+
+aprendizado: Quando a IA lê a fonte oficial da empresa, suas respostas ficam fundamentadas em informações verificáveis, reduzindo suposições e inconsistências.
+
+fonte: 00_Conhecimento/Manual_AfroConnect.md
