@@ -55,11 +55,11 @@ Sucesso do Cliente · AfroConnect
 
 ## PED-006 · Pousada Maré Alta · Aguardando decisão do cliente
 
-**Assunto:** AfroConnect | Sobre o seu pedido PED-006
+**Assunto:** AfroConnect | PED-006: seu tempo para decidir e a validade da proposta
 
 Olá, equipe da Pousada Maré Alta!
 
-Entendemos que a pousada precisa de mais uma semana para decidir sobre os 20 kits do PED-006. Até lá, o pedido segue em aberto e ainda não está confirmado. Próximo passo: aguardamos seu retorno e, se ajudar na decisão, tiramos qualquer dúvida por aqui.
+Entendemos que a pousada precisa de mais uma semana para decidir sobre os 20 kits do PED-006, e respeitamos esse tempo. Só um cuidado: nossas propostas valem 5 dias, então, se a decisão vier depois disso, vamos reconfirmar as condições com a nossa equipe antes de fechar o pedido. Próximo passo: aguardamos seu retorno e, se alguma dúvida estiver pesando na decisão, é só responder este e-mail que ajudamos.
 
 Sucesso do Cliente · AfroConnect
 
