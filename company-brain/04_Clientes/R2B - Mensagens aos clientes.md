@@ -1,51 +1,71 @@
-# R2B · Mensagens aos clientes · por status (versão corrigida)
+# R2B · Mensagens aos clientes · Clientes
 
-Regra: nenhuma mensagem promete prazo, preço, desconto, compensação ou exceção que o CEO não tenha aprovado.
+Regra: só confirmamos o que tem plano Viável, parecer Recomendo e decisão Aprovado do CEO (Manual, regra 3). Nada de prazo, preço ou desconto novo.
 Simulação: nenhuma mensagem é enviada de verdade.
 
-## PED-001 · Nova condição em análise interna
+## PED-001 · Instituto Horizonte · Ana Lima · Nova condição em análise
 
-**Assunto:** AfroConnect | Atualização do seu pedido PED-001
+**Assunto:** AfroConnect | Sua proposta para o encontro anual (PED-001)
 
-Olá, [NOME DO CONTATO]!
+Olá, Ana!
 
-Sou [SEU NOME], de Sucesso do Cliente da AfroConnect, e sigo acompanhando o seu pedido PED-001.
+Recebemos sua proposta de fechar os 200 kits do encontro anual do Instituto Horizonte a R$150 cada, sem desconto, com entrega até o dia 10. Ela está em análise interna e ainda precisa da aprovação da nossa diretoria, por isso ainda não podemos confirmar. Próximo passo: retornamos assim que houver decisão e, se surgir alguma dúvida, é só responder este e-mail.
 
-Passando para avisar que a nova condição está em análise interna. Por ora, ela não foi aprovada nem recusada, e por isso não vou antecipar nenhuma data ou valor. Assim que houver uma posição confirmada, retorno por aqui.
+Sucesso do Cliente · AfroConnect
 
-Se tiver qualquer dúvida, é só responder este e-mail.
+## PED-002 · Cooperativa Raízes do Campo · Confirmado
 
-Abraço,
-[SEU NOME] · Sucesso do Cliente · AfroConnect
+**Assunto:** AfroConnect | Pedido PED-002 confirmado
 
-## PED-002, PED-003 e PED-004 · Confirmação de pedido (já enviada, sem alteração)
+Olá, equipe da Cooperativa Raízes do Campo!
 
-Mantidas como estão. CEO aprovou no R1 e os clientes aceitaram as condições enviadas (Carta C). O registro segue com "Confirmação de pedido enviada".
+Que bom ter a cooperativa com a gente: o pedido PED-002 está confirmado, com 30 kits a R$150 cada, sem desconto, total de R$4.500 e entrega até o dia 7. O pagamento segue o combinado: 50% na confirmação e 50% na entrega. Próximo passo: avisamos por aqui assim que os kits saírem para entrega.
 
-## PED-005 · Agradecimento pelo retorno
+Sucesso do Cliente · AfroConnect
 
-**Assunto:** AfroConnect | Obrigado pelo retorno, PED-005
+## PED-003 · Clínica Vida Plena · Confirmado
 
-Olá, [NOME DO CONTATO]!
+**Assunto:** AfroConnect | Pedido PED-003 confirmado
 
-Obrigado pelo retorno sobre o pedido PED-005 e pela atenção dedicada à nossa proposta.
+Olá, equipe da Clínica Vida Plena!
 
-Registramos a sua decisão. Ficamos à disposição para conversar sobre novos projetos sempre que fizer sentido para vocês.
+O pedido PED-003 da clínica está confirmado, com 25 kits a R$150 cada, 3% de desconto, total de R$3.637,50 e entrega até o dia 8. O pagamento segue o combinado: 50% na confirmação e 50% na entrega. Próximo passo: avisamos por aqui assim que os kits saírem para entrega.
 
-Abraço,
-[SEU NOME] · Sucesso do Cliente · AfroConnect
+Sucesso do Cliente · AfroConnect
 
-## PED-006 · Prazo entendido, aguardando decisão
+## PED-004 · Aroeira Advogados Associados · Confirmado
 
-**Assunto:** AfroConnect | Atualização do seu pedido PED-006
+**Assunto:** AfroConnect | Pedido PED-004 confirmado
 
-Olá, [NOME DO CONTATO]!
+Olá, equipe da Aroeira Advogados Associados!
 
-Entendemos a importância do prazo para vocês. O pedido PED-006 ainda não está confirmado, pois aguardamos a decisão. Não vamos antecipar datas ou valores antes disso.
+O pedido PED-004 do escritório está confirmado, com 40 kits a R$150 cada, 5% de desconto, total de R$5.700 e entrega até o dia 9. O pagamento segue o combinado: 50% na confirmação e 50% na entrega. Próximo passo: avisamos por aqui assim que os kits saírem para entrega.
 
-Assim que tivermos uma posição, avisamos por aqui.
+Sucesso do Cliente · AfroConnect
 
-Abraço,
-[SEU NOME] · Sucesso do Cliente · AfroConnect
+## PED-005 · Faísca Digital · Recusado pelo cliente
 
-fonte: 00_Conhecimento/Manual_AfroConnect.md; 05_Diretoria/R1 - Registro CEO.md; 01_Comercial/R1 - Registro Comercial.md; 01_Comercial/Caixa de entrada/Carta C - Respostas dos clientes.md; 03_Financeiro/R2B - Parecer revisado.md
+**Assunto:** AfroConnect | Obrigado pelo retorno sobre o PED-005
+
+Olá, equipe da Faísca Digital!
+
+Obrigado por nos avisar que vocês fecharam com outro fornecedor; respeitamos a decisão e registramos o encerramento do PED-005. Foi bom conversar com vocês sobre os 60 kits. Próximo passo: quando surgir um novo projeto, é só responder este e-mail.
+
+Sucesso do Cliente · AfroConnect
+
+## PED-006 · Pousada Maré Alta · Aguardando decisão do cliente
+
+**Assunto:** AfroConnect | Sobre o seu pedido PED-006
+
+Olá, equipe da Pousada Maré Alta!
+
+Entendemos que a pousada precisa de mais uma semana para decidir sobre os 20 kits do PED-006. Até lá, o pedido segue em aberto e ainda não está confirmado. Próximo passo: aguardamos seu retorno e, se ajudar na decisão, tiramos qualquer dúvida por aqui.
+
+Sucesso do Cliente · AfroConnect
+
+## Contas (confirmados)
+- PED-002: 30 × 150 × (1 − 0/100) = 4.500
+- PED-003: 25 × 150 × (1 − 3/100) = 3.637,50
+- PED-004: 40 × 150 × (1 − 5/100) = 5.700
+
+fonte: 00_Conhecimento/Manual_AfroConnect.md; 01_Comercial/R1 - Registro Comercial.md; 01_Comercial/Caixa de entrada/Carta A - E-mail do Instituto Horizonte.md; 01_Comercial/Caixa de entrada/Carta C - Respostas dos clientes.md; 02_Operacoes/R1 - Registro Operações.md; 03_Financeiro/R1 - Registro Financeiro.md; 03_Financeiro/R2B - Parecer revisado.md; 05_Diretoria/R1 - Registro CEO.md
