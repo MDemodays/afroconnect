@@ -5,6 +5,13 @@ pedido;parecer;recebido;pago
 PED-001;Segurar;0;0
 ```
 
+## REVISÃO (04/12/2026, 12:10) — a pedido do CEO
+- **Número vigente: R$ 130.** O `02_Operacoes/R2 - Registro Operações.md` registra `custo_compra = 10400` (80 × 130); o R$ 100 vale só para as 50 unidades do PC-001 original.
+- **O parecer "Recomendo" citado pelo CEO é da R1**, quando o custo era R$ 18.600 (31,11%). Com R$ 21.000, a margem é 26,32% e o parecer é **Segurar** — mantido após recalcular.
+- **Regra de desconto máximo com o custo atual:** estoque 19,05% · compra a R$ 100 = 0% · compra a R$ 130 = inviável · mix do PED-001 = 0% · mix de 170 kits = 5,04%.
+- **Preço-alvo do fornecedor:** R$ 116,88 para os 5% voltarem a fechar 30%.
+- Detalhamento em `R2 - Parecer financeiro revisado.md`.
+
 ## FATO · PED-001 com o custo vigente (R$ 130 nos 80 kits comprados)
 Custo = 120 × 80 + 80 × 130 + 200 × 5 = 9.600 + 10.400 + 1.000 = **R$ 21.000**.
 
