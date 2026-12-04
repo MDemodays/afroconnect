@@ -17,13 +17,12 @@ Conferência: 300 × 80 = 24.000; 20.000 + 24.000 = 44.000; 44.000 − 0 = 44.00
 
 O estoque é dinheiro já gasto: consumi-lo é custo, mas não tira mais caixa (Manual §3, regra 6). Só compra complementar e logística saem do caixa — compra paga na chegada (dia 4) e logística na entrega; clientes pagam 50% na confirmação e 50% na entrega (Manual §2).
 
-## A DEFINIR PELA MESA · Reserva mínima de caixa
+## FATO · Reserva mínima de caixa (decisão da mesa)
 
-Ainda sem decisão da mesa — registrado como "a definir", não como zero (Manual, glossário).
+**R$ 10.000** (50% do caixa de abertura), aprovada pela mesa em 04/12/2026 sobre a sugestão do Financeiro. Base: banca cerca de 95 kits de compra complementar já com logística (95 × R$ 105 = R$ 9.975), um ciclo de compra sem depender de entrada nova. Abaixo de R$ 10.000, compra nova só com aprovação do CEO.
 
-## SUGESTÃO
+## A DEFINIR PELA MESA
 
-- Reserva mínima de **R$ 10.000** (50% do caixa de abertura). Esse valor banca cerca de 95 kits de compra complementar já com logística (95 × R$ 105 = R$ 9.975), ou seja, um ciclo de compra sem depender de entrada nova. Abaixo disso, compra nova só com aprovação do CEO.
-- Definir também o critério de prioridade de pagamento quando duas compras caírem no mesmo dia — hoje é decisão "no escuro", e é o tipo de regra que o Company Brain deveria carregar.
+- Critério de prioridade de pagamento quando duas compras caírem no mesmo dia — ainda "a definir", não é zero (Manual, glossário).
 
 fonte: 00_Conhecimento/Manual_AfroConnect.md (§2, §3.6, §4, §9); valores de abertura informados pela mesa nesta conversa em 04/12/2026 (sem Carta R1fin nesta sessão)
