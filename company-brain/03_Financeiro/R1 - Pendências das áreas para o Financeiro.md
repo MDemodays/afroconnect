@@ -22,6 +22,6 @@ Conclusão: **nenhuma área fez pedido formal ao Financeiro ainda**. A lista aba
 
 ## SUGESTÃO
 - Publicar um checklist de aprovação financeira (piso de 30%, alçada de 5%, teto de compra de R$ 5.000, reserva mínima de R$ 10.000) para as áreas usarem antes de pedir parecer, reduzindo idas e vindas.
-- O caso vivo hoje é o pedido de 200 kits (R$ 27.000, margem 31,11%), que depende de PED no Comercial e de aprovação do CEO pelo desconto de 10%.
+- Correção de leitura: o pedido de 200 kits (R$ 27.000, margem 31,11%) é o **exemplo resolvido do Manual** em `00_Conhecimento/O que é um Company Brain.md`, com os mesmos números — não é pedido registrado. Não há caso vivo hoje; o parecer da consulta serve de modelo de cálculo, não de aprovação pendente.
 
 fonte: 00_Conhecimento/Manual_AfroConnect.md (§3, §4, §5); 01_Comercial/00 - Mapa da area Comercial.md; 02_Operacoes/00 - Mapa da área.md; 04_PosVendas/00 - Mapa da área.md; 03_Financeiro/R1 - Balanço de abertura.md; 03_Financeiro/R1 - Parecer consulta 200 kits.md
