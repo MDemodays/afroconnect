@@ -1,5 +1,7 @@
 # R1 · Estoque e demanda · Financeiro
 
+> Atualização R2 (04/12/2026, 12:00): o fornecedor reajustou os kits do PED-001 de R$ 100 para R$ 130. Os números desta leitura valem para o preço de R$ 100; os valores vigentes estão em `R2 - Aprovação do PC-001.md` e `R2 - Registro Financeiro.md`.
+
 Código do Manual: BAOBA-26. Leitura da fonte única em 04/12/2026, 11:54.
 
 ## FATO · Estoque

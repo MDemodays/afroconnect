@@ -1,5 +1,7 @@
 # R1 · Projeção de caixa da semana · Financeiro
 
+> Atualização R2 (04/12/2026, 12:00): o fornecedor reajustou os kits do PED-001 de R$ 100 para R$ 130. Os números desta leitura valem para o preço de R$ 100; os valores vigentes estão em `R2 - Aprovação do PC-001.md` e `R2 - Registro Financeiro.md`.
+
 Código do Manual: BAOBA-26. Dia 1. Base: Carta R1fin (caixa R$ 20.000; estoque 300 kits a R$ 80 já pagos; sem dívidas).
 
 ## FATO · Como o caixa se move
