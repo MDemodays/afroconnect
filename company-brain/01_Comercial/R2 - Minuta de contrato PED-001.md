@@ -1,5 +1,5 @@
 # Minuta de contrato · PED-001 · R2
-Status: MINUTA, não enviada e não assinada. Tudo fictício. Eficácia sujeita ao plano Viável de Operações, parecer Recomendo do Financeiro e decisão Aprovado do CEO (Manual, seção 3, regra 3). Substitui `R2A - Minuta de contrato PED-001.md`.
+Status: CANCELADA, o PED-001 foi cancelado pela mesa e está Recusado no registro; a minuta fica só como histórico. Status anterior: MINUTA, não enviada e não assinada. Tudo fictício. Eficácia sujeita ao plano Viável de Operações, parecer Recomendo do Financeiro e decisão Aprovado do CEO (Manual, seção 3, regra 3). Substitui `R2A - Minuta de contrato PED-001.md`.
 
 ## Contrato de fornecimento de kits corporativos
 **Partes.** Contratada: AfroConnect (Comercial). Contratante: Instituto Horizonte, representado por Ana Lima (Compras).

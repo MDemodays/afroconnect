@@ -11,7 +11,7 @@ Nota: a mesa pediu o briefing "para aprovar" sem escolher entre A, B ou C. A sug
 | PED-006 | Construtora Baobá | R$4.410 | 42,2% | Aprovar condicionado | Cliente ainda pediu mais uma semana |
 | PED-007 | Hospital Sankofa | R$4.320 | 41,0% | Aprovar condicionado | Cliente ainda não respondeu |
 | PED-008 | Instituto Griô | R$4.455 | 42,8% | Aprovar condicionado | Cliente ainda não respondeu |
-| PED-001 | Instituto Horizonte | R$28.500 | **26,3%** | **Revisar, não aprovar como está** | Ver abaixo |
+| PED-001 | Instituto Horizonte | R$28.500 | 26,3% | **Cancelado pela mesa (Recusado)** | Ver nota abaixo; sem ação de aprovação |
 | PED-005 | Grupo Savana Logística | R$4.275 | 40,4% | Fora da fila (Recusado pelo cliente) | Fechou com outro fornecedor por preço |
 
 ## FATO · Pedidos de 30 kits (PED-002, 003, 004, 006, 007, 008)
@@ -34,6 +34,9 @@ Nota: a mesa pediu o briefing "para aprovar" sem escolher entre A, B ou C. A sug
 | Reduzir o pedido para 170 kits, com 5% | 30,03% |
 
 - Qualquer mudança de número exige nova aprovação do CEO (Manual, seção 3, regra 4).
+
+## Atualização · PED-001 cancelado pela mesa
+Depois deste briefing, a mesa decidiu cancelar o PED-001. O registro está como Recusado em `R2 - Registro Comercial.md`. O restante deste briefing sobre o PED-001 fica como histórico.
 
 ## Atenção · aviso do Pós-Vendas
 `04_PosVendas/R2 - Aviso ao Comercial PED-001.md` informa que o CEO recusou o PED-001, mas essa decisão não está registrada no Company Brain. O Comercial mantém o PED-001 como Em negociação até a decisão aparecer na fonte. Se for definitiva, o Comercial passa o PED-001 a Recusado e o Pós-Vendas encerra o onboarding.
