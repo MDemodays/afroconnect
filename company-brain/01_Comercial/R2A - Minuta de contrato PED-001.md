@@ -1,4 +1,5 @@
 # Minuta de contrato · PED-001
+SUPERADA por `R2 - Minuta de contrato PED-001.md` (a mesa recusou a multa e ofereceu prioridade de produção). Mantida só como histórico.
 Status: MINUTA, não enviada e não assinada. Tudo fictício. Eficácia sujeita à aprovação do CEO (Manual, seção 3, regra 3).
 
 ## Contrato de fornecimento de kits corporativos
