@@ -2,15 +2,15 @@
 
 Código do Manual: BAOBA-26. Dia 1 do jogo. Mesa 3 · Financeiro.
 
-> Rastreabilidade: os valores abaixo foram **informados pela mesa** (Edson, Aline, Natalia e Gabriel) em 04/12/2026, porque a Carta R1fin ainda não foi entregue nesta sessão. São premissa da mesa, não leitura de carta do jogo. Se a carta chegar com números diferentes, este balanço é republicado.
+> Rastreabilidade: os valores abaixo foram **informados pela mesa** (Edson, Aline, Natalia e Gabriel) às 11:26 e depois **confirmados pela Carta R1fin** entregue pelo jogo às 11:45 — mesma posição, sem divergência. O balanço passa de premissa a leitura de carta.
 
 ## FATO · Balanço de abertura (dia 1)
 
 | Conta | Valor | Base |
 |---|---:|---|
-| Caixa | **R$ 20.000** | Informado pela mesa |
-| Estoque | 300 kits × R$ 80 = **R$ 24.000** (já pagos) | Informado pela mesa; custo unitário do Manual §2 |
-| Contas a pagar | **R$ 0** | Informado pela mesa |
+| Caixa | **R$ 20.000** | Carta R1fin |
+| Estoque | 300 kits × R$ 80 = **R$ 24.000** (já pagos) | Carta R1fin; custo unitário do Manual §2 |
+| Contas a pagar | **R$ 0** | Carta R1fin |
 | **Patrimônio** | **R$ 44.000** | Caixa + estoque (20.000 + 24.000) |
 
 Conferência: 300 × 80 = 24.000; 20.000 + 24.000 = 44.000; 44.000 − 0 = 44.000.
@@ -25,4 +25,4 @@ O estoque é dinheiro já gasto: consumi-lo é custo, mas não tira mais caixa (
 
 - Critério de prioridade de pagamento quando duas compras caírem no mesmo dia — ainda "a definir", não é zero (Manual, glossário).
 
-fonte: 00_Conhecimento/Manual_AfroConnect.md (§2, §3.6, §4, §9); valores de abertura informados pela mesa nesta conversa em 04/12/2026 (sem Carta R1fin nesta sessão)
+fonte: 00_Conhecimento/Manual_AfroConnect.md (§2, §3.6, §4, §9); 03_Financeiro/Caixa de entrada/Carta R1 - Abertura do caixa.md (entregue pelo jogo em 04/12/2026, 11:45)
