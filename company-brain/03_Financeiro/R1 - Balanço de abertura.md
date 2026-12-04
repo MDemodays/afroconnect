@@ -2,32 +2,44 @@
 
 Código do Manual: BAOBA-26. Dia 1 do jogo. Mesa 3 · Financeiro.
 
-## FATO | Posição de abertura
+> Nota de rastreabilidade: a Carta R1fin chegou depois do fechamento da R1. O balanço é republicado na abertura da R2 com os números da carta; a versão anterior registrava caixa e estoque como "Sem dados".
+
+## FATO | Balanço de abertura (dia 1)
 
 | Conta | Valor | Base |
 |---|---:|---|
-| Caixa | **Sem dados** | O Manual não informa saldo inicial de caixa (§2) |
-| Estoque reservado | 330 kits · R$26.400 a custo | 120 kits do PED-001 + 30 kits de cada pedido de PED-002 a PED-008 (§2), ao custo de R$80 |
-| Estoque total | **Sem dados** | O Manual informa a reserva, não o estoque total disponível |
-| Contas a pagar | R$0 | Nenhuma compra complementar existe antes da primeira rodada de vendas |
-| Patrimônio | **Sem dados** | Depende do caixa e do estoque total, ambos não informados |
+| Caixa | **R$20.000** | Carta R1fin |
+| Estoque | 300 kits × R$80 = **R$24.000** (já pagos) | Carta R1fin; Manual §2 |
+| Contas a pagar | **R$0** | Carta R1fin |
+| **Patrimônio** | **R$44.000** | Caixa + estoque |
 
-## FATO | O que a abertura já permite afirmar
+Compromisso assumido e ainda não pago: PC-001 de R$10.000, com pagamento na chegada (dia 4) — vira conta a pagar no dia 4, não na abertura.
 
-- O custo de R$80 por kit é **custo, não caixa**: o estoque já foi comprado e pago (regra 6). Consumi-lo não reduz o caixa da rodada.
-- O único desembolso previsto para um pedido com estoque é a logística de R$5 por kit; pedido que precise de compra complementar acrescenta R$100 por kit comprado.
-- A partir de R$5.000 de compra complementar, o pagamento depende de aprovação deste Financeiro (regra 8).
+## FATO | Reserva mínima de caixa
 
-## FATO | Lacunas registradas (regra 6 do Manual: seguir com a regra e registrar a lacuna)
+**R$10.000** (50% do caixa de abertura). Critério: cobrir um ciclo de compra complementar e a logística de uma semana sem depender de entrada nova. Abaixo disso, compra nova só com aprovação do CEO.
 
-1. **Caixa de abertura:** sem saldo informado, todo cálculo de caixa desta rodada será tratado como variação (o que entrou menos o que saiu), nunca como saldo final.
-2. **Estoque total:** sem o número, não é possível dizer quantos kits livres existem além dos 330 reservados — pergunta objetiva para Operações.
-3. **Patrimônio:** não calculável enquanto 1 e 2 estiverem abertos.
+## FATO | Projeção de caixa da semana
+
+Cenário da carta: ~400 kits vendidos, 100 comprados, prazo médio dentro da semana.
+
+Base das entradas: receita dos três pedidos que o cliente já aceitou (PED-002 R$8.550 + PED-003 R$5.820 + PED-004 R$4.500 = R$18.870), metade na confirmação e metade na entrega. PED-001 e PED-006 estão em negociação e ficam fora da projeção.
+
+| Momento | Entrada | Saída | Caixa projetado |
+|---|---:|---:|---:|
+| Abertura | — | — | 20.000 |
+| Confirmações (50% dos 3 aceitos) | +9.435 | — | 29.435 |
+| Dia 4 · pagamento do PC-001 | — | −10.000 | 19.435 |
+| Entregas · logística dos 6 pedidos | — | −2.000 | 17.435 |
+| Entregas (50% restante dos 3 aceitos) | +9.435 | — | 26.870 |
+
+Upside: se o CEO aprovar PED-001 (R$28.500) e PED-006 (R$2.940), entram mais R$31.440, sendo R$15.720 na confirmação.
+
+Pior caso: nenhuma confirmação até o dia 4 → 20.000 − 10.000 = **R$10.000** de caixa, exatamente na reserva mínima, antes de qualquer logística. É o motivo da condição de aprovação do PC-001 na R2.
 
 ## SUGESTÃO
 
-- Operações: informar o estoque total em kits para fechar a lacuna 2 no plano da próxima rodada.
-- Diretoria: definir, se houver número disponível, o caixa de abertura — sem ele, o cockpit mostrará variação de caixa, e não saldo.
-- Financeiro: manter o critério "previsão não é receita" até a primeira entrega completa (regra 5).
+- Aprovar o PC-001 na R2 condicionado à entrada das confirmações de 50% antes do dia 4.
+- Revisar a reserva mínima ao fim da primeira semana de entregas, com o caixa realizado no lugar da projeção.
 
-fonte: 00_Conhecimento/Manual_AfroConnect.md; 03_Financeiro/00 - Prova 1 Financeiro.md
+fonte: 00_Conhecimento/Manual_AfroConnect.md; 03_Financeiro/Caixa de entrada/Carta R1 - Abertura do caixa.md; 02_Operacoes/R1 - Pedido de compra PC-001.md; 01_Comercial/R1 - Registro Comercial.md
