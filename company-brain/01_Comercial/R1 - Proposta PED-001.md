@@ -3,7 +3,7 @@ etapa: R1 · decisão da mesa: cenário 2 (contraproposta com 5% de desconto) ·
 
 | Campo | Valor |
 |---|---|
-| Cliente | a confirmar (não informado pela mesa) |
+| Cliente | Instituto Horizonte (contato: Ana Lima, Compras) |
 | Produto e quantidade | KIT-01, 200 kits |
 | Preço unitário | R$150 |
 | Desconto | 5% (dentro da alçada do Comercial) |
@@ -18,7 +18,7 @@ etapa: R1 · decisão da mesa: cenário 2 (contraproposta com 5% de desconto) ·
 - Margem: (28.500 − 18.600) ÷ 28.500 = 34,7% (mínimo 30%)
 
 ## Pressupostos a confirmar
-- Pedido é o PED-001, com 120 kits de estoque reservados e 80 por compra complementar (R$100, chega no dia 4).
+- PED-001 confirmado pela carta R1 do jogo, com 120 kits de estoque reservados e 80 por compra complementar (R$100, chega no dia 4).
 - Pedido só vira Aceito com plano Viável (Operações), parecer Recomendo (Financeiro) e decisão Aprovado (CEO). Compra de R$8.000 passa pela aprovação do Financeiro antes do pagamento (Check-in da Mesa 3).
 
 fonte: 00_Conhecimento/Manual_AfroConnect.md (seções 2, 3, 4 e 8); 03_Financeiro/00 - Check-in Mesa 3.md; decisão da mesa nesta conversa
